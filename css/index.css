@@ -1,0 +1,56 @@
+/* ----------------------
+        RESET 
+----------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+/* ----------------------
+        MAIN
+----------------------*/
+.container {
+  margin: auto;
+  width: 1200px;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card-wrapper {
+  height: 300px;
+  width: 300px;
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 6px;
+}
+.car-card {
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .cars-container {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  .car-card {
+    padding: 20px;
+  }
+}
